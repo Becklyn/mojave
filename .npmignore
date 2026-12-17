@@ -5,12 +5,9 @@
 /.idea
 /.npmignore
 /.travis.yml
-/browserstack.json
-/kaba.js
 /node_modules
 /package-lock.json
 /sizereport.config.js
-/tests
 /tests-tsconfig.json
 /yarn.lock
 

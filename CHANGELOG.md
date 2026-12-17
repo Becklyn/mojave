@@ -1,3 +1,9 @@
+5.20.2
+======
+
+*   (improvement) removed kaba and bumped query-string package to fix vulnerabilities
+
+
 5.20.1
 ======
 

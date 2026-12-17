@@ -46,41 +46,20 @@ A global loader, that adds an overlay to your app until the loading is finished.
 Contributing / Development
 --------------------------
 
-To run the tests, first install all dependencies:
+Install all dependencies:
 
-```js
+```bash
 npm install
 ```
 
-Then run the [kaba](https://github.com/Becklyn/kaba) default task:
+Then build the library:
 
 ```bash
-npx kaba
+npm run build
 ```
 
-You need to run this task after every change in the library.
 You can also start a watcher to continuously build the library:
 
 ```bash
-npx kaba -d
+npm run dev
 ```
-
-
-Now open the file in `tests/index.html` in a web browser.
-
-
-### Test case files
-
-Place all test case files under `tests/cases/` as regular `.js` files.
-
-The tests files are built using `tests/build/all-tests.js`, so if you add a new test case file, you must add an import there.
-This build is compiled using kaba, so you can use regular modern JS.
-
-
-### Working on the project
-
-1. Make your changes in the library
-2. If you added a new file, update the bundle build in `tests/build/all-tests.js`
-3. Bundle the library via `kaba`
-4. Write your tests in `tests/cases/`
-5. Open the QUnit page in your browser and check whether all tests work correctly.

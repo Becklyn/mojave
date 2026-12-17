@@ -8,8 +8,6 @@ let compiledFiles = glob.sync("**/*.{d.ts,js}", {
     ignore: [
         "@types/**/*",
         "node_modules/**/*",
-        "tests/**/*",
-        "kaba.js",
         "sizereport.config.js",
     ],
 });

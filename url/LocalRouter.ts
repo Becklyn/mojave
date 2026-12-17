@@ -1,4 +1,4 @@
-import {parse, stringify} from "query-string";
+import qs from "query-string";
 import {on} from "../dom/events";
 import {extend} from "../extend";
 
@@ -58,7 +58,7 @@ function generateQueryString (route: string, params: RouteParams) : string
     // keep all existing parameters and only overwrite the known ones
     const existingParameters = parseQueryString(document.location.search);
 
-    return "?" + stringify(extend(existingParameters, {route}, params), {
+    return "?" + qs.stringify(extend(existingParameters, {route}, params), {
         skipNull: true,
         skipEmptyString: true,
         // sort parameters, so that "route" is always the first one
@@ -89,7 +89,7 @@ function generateQueryString (route: string, params: RouteParams) : string
  */
 function parseQueryString (queryString: string) : RouteParams
 {
-    return parse(queryString, {parseNumbers: true}) as RouteParams;
+    return qs.parse(queryString, {parseNumbers: true}) as RouteParams;
 }
 
 

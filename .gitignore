@@ -1,6 +1,5 @@
 /node_modules
 /package-lock.json
-/tests/dist
 /yarn.lock
 
 # ignore build files
@@ -8,10 +7,7 @@
 *.js
 !/@types/*.d.ts
 
-# don't ignore test files
-!/tests/**/*.js
 !/.build/*
 
 # don't ignore build config
-!/kaba.js
 !/sizereport.config.js

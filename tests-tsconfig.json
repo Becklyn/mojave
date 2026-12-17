@@ -8,9 +8,14 @@
         "sourceMap": false,
         "removeComments": true,
         "strict": false,
+        "skipLibCheck": true,
         "strictNullChecks": true,
         "noImplicitThis": true,
         "moduleResolution": "node",
+        "baseUrl": "./@types",
+        "paths": {
+            "query-string": ["query-string.d.ts"]
+        },
         "experimentalDecorators": true,
         "alwaysStrict": false,
         "allowSyntheticDefaultImports": true,

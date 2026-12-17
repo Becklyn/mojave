@@ -111,10 +111,9 @@ export class ToastManager implements mojaveIntegration.ToastManagerInterface
             }
         }
 
-        const Toast = this.toastImplementation;
-
+        // use `h()` instead of JSX: TS 3.9 rejects function components that may return `undefined` (newer preact typings)
         render(
-            <Toast action={action} impact={toast.impact}>{toast.text}</Toast>,
+            h(this.toastImplementation, {action, impact: toast.impact}, toast.text),
             this.container
         );
 

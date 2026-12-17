@@ -17,7 +17,8 @@
         "build:ts": "node_modules/.bin/tsc --version && node_modules/.bin/tsc -p tests-tsconfig.json --diagnostics --noEmitOnError --noErrorTruncation --listEmittedFiles --pretty",
         "clean": "node .build/clean.js",
         "dev": "node_modules/.bin/tsc -p tests-tsconfig.json --noEmitOnError --noErrorTruncation --listEmittedFiles --pretty -w",
-        "prepublishOnly": "npm run build"
+        "prepublishOnly": "npm run build",
+        "test": "echo \"No tests\""
     },
     "dependencies": {
         "mitt": "^2.1.0",

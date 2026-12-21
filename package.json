@@ -29,7 +29,7 @@
         "unfetch": "^4.1.0"
     },
     "devDependencies": {
-        "glob": "^7.1.6",
+        "glob": "^15.0.0",
         "travis-size-report": "^1.1.0",
         "typescript": "^3.9.7"
     },
